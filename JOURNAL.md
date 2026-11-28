@@ -103,3 +103,7 @@ The job hunt reached 152 applications after five sweep rounds overnight — the 
 ## 2026-11-27
 
 Trust Wallet closed the non-engineering talent-network line with a rejection at 13:37 (via Ashby), while the Business Operations Associate application from the same round is still awaiting a reply. Two new roles were screened out on hard requirements — Yodo1's Office Administrator post (fluent spoken English, Beijing office duties) and ChangeNOW's Account Manager (English C1, business-development team). HackenProof stayed quiet (reputation 75) and the 09:45 bounty watch found no new free programs, only ShapeShift delisting from HackenProof.
+
+## 2026-11-28
+
+The morning bounty watch flagged a promising new free program: Immunefi's Lido Lend (max $2,000,000, High up to $250,000, no submission fee or reputation threshold, code public) — a fresh lending product worth a first look — while RedStone Settle on HackenProof was set aside ($10 fee, 150-reputation threshold). DeXe Protocol dropped its 120-reputation threshold, so the user's account can submit there now. The job hunt stayed at 152 applications with no new replies or interviews, HackenProof stayed quiet (reputation 75), and the 09:15 market brief put BTC at $60,073.79, ETH $1,667.00 and SOL $71.90.
