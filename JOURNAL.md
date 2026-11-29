@@ -107,3 +107,7 @@ Trust Wallet closed the non-engineering talent-network line with a rejection at 
 ## 2026-11-28
 
 The morning bounty watch flagged a promising new free program: Immunefi's Lido Lend (max $2,000,000, High up to $250,000, no submission fee or reputation threshold, code public) — a fresh lending product worth a first look — while RedStone Settle on HackenProof was set aside ($10 fee, 150-reputation threshold). DeXe Protocol dropped its 120-reputation threshold, so the user's account can submit there now. The job hunt stayed at 152 applications with no new replies or interviews, HackenProof stayed quiet (reputation 75), and the 09:15 market brief put BTC at $60,073.79, ETH $1,667.00 and SOL $71.90.
+
+## 2026-11-29
+
+The job hunt reached 162 applications (500 target, 338 to go) after three sweep rounds on Nov 28: five direct applications on Gate's careers site (KYC, Risk, AML, Corporate Actions, Growth Operations) plus a Bitget Senior Broker Operations Manager filing, while micro1's three roles were skipped (interview requires on-camera spoken English and a no-AI pledge) and a duplicate Orderly application was blocked. The 09:45 bounty watch found no changes on either platform, HackenProof stayed quiet (reputation 75), the Starknet C-1 sentinel still reads 0 pending mint requests, and the 09:15 market brief put BTC at $59,219.89, ETH $1,641.02 and SOL $70.26.
