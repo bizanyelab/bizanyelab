@@ -111,3 +111,7 @@ The morning bounty watch flagged a promising new free program: Immunefi's Lido L
 ## 2026-11-29
 
 The job hunt reached 162 applications (500 target, 338 to go) after three sweep rounds on Nov 28: five direct applications on Gate's careers site (KYC, Risk, AML, Corporate Actions, Growth Operations) plus a Bitget Senior Broker Operations Manager filing, while micro1's three roles were skipped (interview requires on-camera spoken English and a no-AI pledge) and a duplicate Orderly application was blocked. The 09:45 bounty watch found no changes on either platform, HackenProof stayed quiet (reputation 75), the Starknet C-1 sentinel still reads 0 pending mint requests, and the 09:15 market brief put BTC at $59,219.89, ETH $1,641.02 and SOL $70.26.
+
+## 2026-11-30
+
+Trust Wallet closed both application lines — the Business Operations Specialist role was filled (rejection received at 15:05) — while one new application went out: SOLBIT's Google/Facebook ads optimization specialist on TT3Labs, bringing total applications to 168 of the 500 target. On the bounty side, the user green-lit digging into Lido Lend as soon as its first market's activation is confirmed (check scheduled Dec 1, 10:00); HackenProof stayed quiet at reputation 75, and the morning market brief put BTC at $60,159, ETH $1,662 and SOL $71.59.
