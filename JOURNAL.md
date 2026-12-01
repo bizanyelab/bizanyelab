@@ -115,3 +115,7 @@ The job hunt reached 162 applications (500 target, 338 to go) after three sweep 
 ## 2026-11-30
 
 Trust Wallet closed both application lines — the Business Operations Specialist role was filled (rejection received at 15:05) — while one new application went out: SOLBIT's Google/Facebook ads optimization specialist on TT3Labs, bringing total applications to 168 of the 500 target. On the bounty side, the user green-lit digging into Lido Lend as soon as its first market's activation is confirmed (check scheduled Dec 1, 10:00); HackenProof stayed quiet at reputation 75, and the morning market brief put BTC at $60,159, ETH $1,662 and SOL $71.59.
+
+## 2026-12-01
+
+The job hunt reached 174 of the 500-application target after the late-night round added three filings (Bitget Growth Product Operations plus two Rise Data Labs AI-training roles), while the Bitpanda AML & KYC Operations role was screened out (hybrid office, degree mismatch, English customer-facing shifts). On the bounty side, Lido Lend's first market was confirmed activated on-chain this morning (borrow WETH / collateral wstETH, 98% LLTV, 5,000 WETH supply cap ≈ $8.28M) — deposits are still dust and borrowing is zero, so fork-delta digging opens now while a submittable High still waits on real liquidity; the morning bounty watch found no new programs (STBL paused, Wormhole and XOXNO delisted), HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,483, ETH $1,664 and SOL $72.30 with the fear/greed index at 12 (extreme fear).
