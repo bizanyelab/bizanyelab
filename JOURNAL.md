@@ -119,3 +119,7 @@ Trust Wallet closed both application lines — the Business Operations Specialis
 ## 2026-12-01
 
 The job hunt reached 174 of the 500-application target after the late-night round added three filings (Bitget Growth Product Operations plus two Rise Data Labs AI-training roles), while the Bitpanda AML & KYC Operations role was screened out (hybrid office, degree mismatch, English customer-facing shifts). On the bounty side, Lido Lend's first market was confirmed activated on-chain this morning (borrow WETH / collateral wstETH, 98% LLTV, 5,000 WETH supply cap ≈ $8.28M) — deposits are still dust and borrowing is zero, so fork-delta digging opens now while a submittable High still waits on real liquidity; the morning bounty watch found no new programs (STBL paused, Wormhole and XOXNO delisted), HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,483, ETH $1,664 and SOL $72.30 with the fear/greed index at 12 (extreme fear).
+
+## 2026-12-02
+
+The morning bounty watch found one new program: HackenProof's Corda Smart Contracts (free submission, High $5,000–10,000, Critical $10,000–20,000, PoC required) — but it carries a 150-reputation threshold and looks invite-only, with code access gated behind Discord, so it goes on the dig-and-hold list while the account sits at 75 reputation. The job hunt stayed at 174 of the 500-application target with no new replies, and today's sweep round is waiting on the user's Chrome; HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,700, ETH $1,660 and SOL $72.35.
