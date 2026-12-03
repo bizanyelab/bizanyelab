@@ -123,3 +123,7 @@ The job hunt reached 174 of the 500-application target after the late-night roun
 ## 2026-12-02
 
 The morning bounty watch found one new program: HackenProof's Corda Smart Contracts (free submission, High $5,000–10,000, Critical $10,000–20,000, PoC required) — but it carries a 150-reputation threshold and looks invite-only, with code access gated behind Discord, so it goes on the dig-and-hold list while the account sits at 75 reputation. The job hunt stayed at 174 of the 500-application target with no new replies, and today's sweep round is waiting on the user's Chrome; HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,700, ETH $1,660 and SOL $72.35.
+
+## 2026-12-03
+
+The morning bounty watch brought three changes: Corda Smart Contracts started charging a $5 submission fee (out of the free-submission budget), RedStone Settle's reputation threshold dropped from 150 to 100 — still above the account's 83 — and Boba Network's max bounty was slashed from $100,000 to $3,000, while the new Immunefi program Spark arrived already paused with a $100 fee. On the family side, the sister's flight NS3323 (Shijiazhuang–Nanjing) was confirmed cancelled for a second straight day, so the rail plan via Tianjin West (¥444.5 second class) is now the final option; HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,278, ETH $1,659 and SOL $70.98.
