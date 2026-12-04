@@ -127,3 +127,7 @@ The morning bounty watch found one new program: HackenProof's Corda Smart Contra
 ## 2026-12-03
 
 The morning bounty watch brought three changes: Corda Smart Contracts started charging a $5 submission fee (out of the free-submission budget), RedStone Settle's reputation threshold dropped from 150 to 100 — still above the account's 83 — and Boba Network's max bounty was slashed from $100,000 to $3,000, while the new Immunefi program Spark arrived already paused with a $100 fee. On the family side, the sister's flight NS3323 (Shijiazhuang–Nanjing) was confirmed cancelled for a second straight day, so the rail plan via Tianjin West (¥444.5 second class) is now the final option; HackenProof stayed quiet at reputation 75, and the market brief put BTC at $59,278, ETH $1,659 and SOL $70.98.
+
+## 2026-12-04
+
+The job hunt reached 175 of the 500-application target after the overnight expansion round landed one filing — Quinto Capital's Market Specialist ($40,000–50,000/year, fully remote, crypto-settled) via Remote OK, with a reply promised within 24 hours — while KuCoin's careers page stays blocked in Chrome pending the user's approval to unblock it. The morning bounty watch flagged a new Immunefi program, Rysk Finance (max $150,000), but it is set aside for now: a $50 submission fee breaks the free-submission budget and Trust Security has already audited it seven times. HackenProof stayed quiet at reputation 75, and the morning market brief put BTC at $53,304, ETH $1,616 and SOL $69.50.
