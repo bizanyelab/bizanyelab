@@ -135,3 +135,7 @@ The job hunt reached 175 of the 500-application target after the overnight expan
 ## 2026-12-05
 
 The job hunt reached 202 of the 500-application target after a deep-search day across TT3Labs, Job3, DeJob and LinkedIn — new filings included Gate content planning (brand), CoinRank content editor/writer, Deepcoin content operations and ChainCatcher reporter/editor, while five repeat submissions on Job3 were caught against the ledger and not counted. SafePal's marketing manager replied to the outreach email and pointed to its careers inbox, but with no matching community or marketing role open that line was closed, and Binance's Spot Operations Specialist application was rejected. The morning bounty watch flagged Immunefi's new Aleo program (max $30,000), set aside for its $75 submission fee under the free-only rule, and HackenProof stayed quiet at reputation 75.
+
+## 2026-12-06
+
+The job hunt held at 202 of the 500-application target: the afternoon deep-search round kept going through Job3, TT3Labs and DeJob, but new filings are waiting on the user to fill in the login cards (Job3 email code, TT3Labs username/password, DeJob login). The morning bounty watch found no new programs and no bounty or fee changes on either platform, HackenProof stayed quiet all day at reputation 75 with no rulings on the pending reports, and the week-ahead plan for Dec 7–13 was delivered — the sister's Dec 11 Baoding→Nanjing trip stays on the Tianjin West rail option (¥444.5 second class), with rain forecast for Nanjing on Dec 12–13.
