@@ -139,3 +139,7 @@ The job hunt reached 202 of the 500-application target after a deep-search day a
 ## 2026-12-06
 
 The job hunt held at 202 of the 500-application target: the afternoon deep-search round kept going through Job3, TT3Labs and DeJob, but new filings are waiting on the user to fill in the login cards (Job3 email code, TT3Labs username/password, DeJob login). The morning bounty watch found no new programs and no bounty or fee changes on either platform, HackenProof stayed quiet all day at reputation 75 with no rulings on the pending reports, and the week-ahead plan for Dec 7–13 was delivered — the sister's Dec 11 Baoding→Nanjing trip stays on the Tianjin West rail option (¥444.5 second class), with rain forecast for Nanjing on Dec 12–13.
+
+## 2026-12-07
+
+The job hunt took one rejection today: EverAI's Performance Marketer role (€47K–100K/year, applied Dec 5 via Ashby) closed with a "not moving forward" email, and no new interview invites or replies arrived across the three mailboxes. On the bounty side, HackenProof stayed quiet at reputation 75 with no rulings on the pending reports, the morning watch flagged SushiSwap's Immunefi submission fee doubling from $25 to $50, and the market brief put BTC at $46,073, ETH $1,425.85 and SOL $60.69 — a sharp leg down from the weekend's levels.
