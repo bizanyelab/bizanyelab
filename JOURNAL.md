@@ -143,3 +143,7 @@ The job hunt held at 202 of the 500-application target: the afternoon deep-searc
 ## 2026-12-07
 
 The job hunt took one rejection today: EverAI's Performance Marketer role (€47K–100K/year, applied Dec 5 via Ashby) closed with a "not moving forward" email, and no new interview invites or replies arrived across the three mailboxes. On the bounty side, HackenProof stayed quiet at reputation 75 with no rulings on the pending reports, the morning watch flagged SushiSwap's Immunefi submission fee doubling from $25 to $50, and the market brief put BTC at $46,073, ETH $1,425.85 and SOL $60.69 — a sharp leg down from the weekend's levels.
+
+## 2026-12-08
+
+The job hunt took another rejection today: Crypto Banter's Social Media Specialist (X) role, applied Dec 5 via LinkedIn Easy Apply, closed with a "limited headcount" rejection, and no interview invites or real replies arrived across the three mailboxes — the total stays at 202 of the 500-application target. The morning market brief had to be generated locally as a fallback after the GitHub Actions run didn't produce one (BTC $46,945.65, ETH $1,436.45, SOL $58.98, SUI $0.59), while the Starknet Staking sentinel read zero pending requests and the bounty watch found no new programs — Acala left Immunefi's list and RedStone Settle's scope looks changed on HackenProof. Final checks for the sister's Dec 11 Baoding→Nanjing trip: Baoding hits 1°C with a -11°C wind chill and AQI 161 on Friday, so heavy winter gear and a mask are a must; Nanjing stays dry on Friday and turns rainy over the weekend.
