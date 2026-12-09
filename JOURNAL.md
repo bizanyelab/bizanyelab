@@ -147,3 +147,7 @@ The job hunt took one rejection today: EverAI's Performance Marketer role (€47
 ## 2026-12-08
 
 The job hunt took another rejection today: Crypto Banter's Social Media Specialist (X) role, applied Dec 5 via LinkedIn Easy Apply, closed with a "limited headcount" rejection, and no interview invites or real replies arrived across the three mailboxes — the total stays at 202 of the 500-application target. The morning market brief had to be generated locally as a fallback after the GitHub Actions run didn't produce one (BTC $46,945.65, ETH $1,436.45, SOL $58.98, SUI $0.59), while the Starknet Staking sentinel read zero pending requests and the bounty watch found no new programs — Acala left Immunefi's list and RedStone Settle's scope looks changed on HackenProof. Final checks for the sister's Dec 11 Baoding→Nanjing trip: Baoding hits 1°C with a -11°C wind chill and AQI 161 on Friday, so heavy winter gear and a mask are a must; Nanjing stays dry on Friday and turns rainy over the weekend.
+
+## 2026-12-09
+
+The morning market brief had to be generated locally as a fallback again (BTC $47,428.87, ETH $1,428.39, SOL $59.87, SUI $0.59), while the Starknet Staking sentinel read zero pending requests at block 26,589,566. The bounty watch flagged Immunefi's new Zama program (max $250,000) but it is set aside under the free-submission rule with its $75 fee, and on HackenProof the UACatsDivision programs left the list while CoinW's reputation threshold was removed entirely.
