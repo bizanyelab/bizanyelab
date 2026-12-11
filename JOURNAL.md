@@ -155,3 +155,7 @@ The morning market brief had to be generated locally as a fallback again (BTC $4
 ## 2026-12-10
 
 The morning market brief needed a local fallback again after the scheduled GitHub run didn't produce one (BTC $49,791.93, ETH $1,495.62, SOL $61.31, SUI $0.59), and the bounty watch flagged one new HackenProof program — Ticko Testnet Web (High $3,001–25,000) — set aside for its $1 submission fee and 100-reputation threshold under the free-submission rule. The Starknet Staking sentinel still reads zero pending requests, and the final ticket recheck for the sister's Dec 11 Baoding→Nanjing trip confirmed second-class seats are still available on both rail options at unchanged prices (¥444.5 via Tianjin West, ¥475 via Shijiazhuang), while first-class on the long legs has sold out.
+
+## 2026-12-11
+
+The job hunt reached 209 of the 500-application target after a deep-search day added six filings — Bybit content operations, Ourbit activity operations and risk roles, Gate growth operations and KYC operations, and Animoca Brands' AI product manager role — with phone-required forms handled only where explicitly approved for those specific applications. The morning market brief was generated locally as a fallback and verified in the briefs repository, while the Starknet Staking sentinel still read zero pending requests.
