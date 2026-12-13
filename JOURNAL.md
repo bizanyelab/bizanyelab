@@ -163,3 +163,7 @@ The job hunt reached 209 of the 500-application target after a deep-search day a
 ## 2026-12-12
 
 Today's recruiting emails were screened with no new applications, keeping the total at 209 of the 500-application target, while the morning market brief was generated locally as a fallback and verified in the briefs repository. The bounty watch found no new programs: Immunefi's Xterio left the list, HackenProof's P2B Exchange reputation threshold rose from 50 to 100, and several Immunefi submission fees increased, so fee-charging programs remain set aside under the free-submission rule.
+
+## 2026-12-13
+
+The morning bounty watch found no new programs on either platform: Immunefi's Aevo left the official list, and Chainlink only showed an updated-time change with no scope fingerprint change. The Starknet Staking sentinel still reads zero pending requests.
