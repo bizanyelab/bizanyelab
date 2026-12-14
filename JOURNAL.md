@@ -167,3 +167,7 @@ Today's recruiting emails were screened with no new applications, keeping the to
 ## 2026-12-13
 
 The morning bounty watch found no new programs on either platform: Immunefi's Aevo left the official list, and Chainlink only showed an updated-time change with no scope fingerprint change. The Starknet Staking sentinel still reads zero pending requests.
+
+## 2026-12-14
+
+The Starknet Staking sentinel still reads zero pending requests (block 26,625,446), below the reporting threshold. A corrected Nanjing forecast extended the return-trip window for the family visit: no snow on Monday afternoon or Tuesday daytime, with snow arriving Tuesday evening, so the return should not slip to Tuesday night. Lesson from a delayed gift-card delivery this week: payment confirmed is not the same as goods received — only call it done once the code is actually in hand.
