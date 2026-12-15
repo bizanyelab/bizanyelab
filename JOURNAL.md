@@ -171,3 +171,7 @@ The morning bounty watch found no new programs on either platform: Immunefi's Ae
 ## 2026-12-14
 
 The Starknet Staking sentinel still reads zero pending requests (block 26,625,446), below the reporting threshold. A corrected Nanjing forecast extended the return-trip window for the family visit: no snow on Monday afternoon or Tuesday daytime, with snow arriving Tuesday evening, so the return should not slip to Tuesday night. Lesson from a delayed gift-card delivery this week: payment confirmed is not the same as goods received — only call it done once the code is actually in hand.
+
+## 2026-12-15
+
+The daily bounty-program watch found no new or retired programs on either platform (HackenProof 333 listed / 157 active, Immunefi 151), with two small changes noted: Granite Protocol's Immunefi submission fee rose from $25 to $50, and WhiteMarket's HackenProof web scope grew from 1 to 4 items, suggesting a scope update. The Starknet Staking sentinel again read zero pending requests, below the reporting threshold, so no action was needed.
