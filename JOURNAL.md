@@ -175,3 +175,7 @@ The Starknet Staking sentinel still reads zero pending requests (block 26,625,44
 ## 2026-12-15
 
 The daily bounty-program watch found no new or retired programs on either platform (HackenProof 333 listed / 157 active, Immunefi 151), with two small changes noted: Granite Protocol's Immunefi submission fee rose from $25 to $50, and WhiteMarket's HackenProof web scope grew from 1 to 4 items, suggesting a scope update. The Starknet Staking sentinel again read zero pending requests, below the reporting threshold, so no action was needed.
+
+## 2026-12-16
+
+The daily bounty-program watch found no new programs on either platform (HackenProof 333 listed / 156 active, Immunefi 151): HackenProof's idOS Apps and SC went offline/paused, and Immunefi's Formation (Orca) only showed an updated-time change with no scope fingerprint change. The Starknet Staking sentinel again read zero pending requests (block 26,639,816), below the reporting threshold, so no action was needed.
