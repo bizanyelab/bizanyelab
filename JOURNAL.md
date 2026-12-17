@@ -179,3 +179,7 @@ The daily bounty-program watch found no new or retired programs on either platfo
 ## 2026-12-16
 
 The daily bounty-program watch found no new programs on either platform (HackenProof 333 listed / 156 active, Immunefi 151): HackenProof's idOS Apps and SC went offline/paused, and Immunefi's Formation (Orca) only showed an updated-time change with no scope fingerprint change. The Starknet Staking sentinel again read zero pending requests (block 26,639,816), below the reporting threshold, so no action was needed.
+
+## 2026-12-17
+
+The daily bounty-program watch found no new or retired programs on either platform, with two changes noted: Kelp DAO's Immunefi max bounty dropped from $250,000 to $50,000 with a new $50 submission fee, and HackenProof's Current Smart Contracts and NAVI Protocol Web scopes showed fingerprint changes suggesting scope updates. The Starknet Staking sentinel read 1 pending request (block 26,646,990), still 3 short of the 4-request threshold, so no action was needed.
