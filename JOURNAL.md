@@ -183,3 +183,7 @@ The daily bounty-program watch found no new programs on either platform (HackenP
 ## 2026-12-17
 
 The daily bounty-program watch found no new or retired programs on either platform, with two changes noted: Kelp DAO's Immunefi max bounty dropped from $250,000 to $50,000 with a new $50 submission fee, and HackenProof's Current Smart Contracts and NAVI Protocol Web scopes showed fingerprint changes suggesting scope updates. The Starknet Staking sentinel read 1 pending request (block 26,646,990), still 3 short of the 4-request threshold, so no action was needed.
+
+## 2026-12-18
+
+Job search continued: a deep scan of current listings surfaced one clean new role worth a tailored application, with the experience gap stated honestly rather than padded. Also noted a fake-recruitment malware warning for crypto job boards — any file or test link from a recruiter gets verified in isolation before it touches a personal machine.
