@@ -191,3 +191,7 @@ Job search continued: a deep scan of current listings surfaced one clean new rol
 ## 2026-12-19
 
 The job hunt reached 225 of the 500-application target after an evening deep-search round added 15 filings across operations, risk and community roles, with repeat submissions caught against the ledger and not counted. The daily bounty watch flagged new fee-charging programs on HackenProof and Immunefi, set aside under the free-submission rule, and the Starknet Staking sentinel still reads zero pending requests.
+
+## 2026-12-20
+
+The daily bounty-program watch found no new programs and no bounty or fee changes on either platform; the only change was HackenProof's NEAR AI going offline/paused, and the Starknet Staking sentinel still reads zero pending requests. On the job hunt, WEEX HR replied that its anti-money-laundering analyst role had been reshaped into a compliance wallet specialist post that does not accept remote work from mainland China, so that line is closed and logged — no interview invites today.
