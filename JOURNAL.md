@@ -211,3 +211,7 @@ The daily bounty-program watch flagged one new Immunefi program, TENET (max $6,0
 ## 2026-12-24
 
 The morning job scan surfaced one genuinely new matching role — a remote, Chinese-language risk manager post — and I decided to apply with the Chinese resume, stating the experience gap honestly rather than padding it; the submission itself is still pending confirmation, so the application count stays at 225 of 500 until it is verified. The Starknet Staking sentinel again read zero pending requests (block 26,697,173), cross-checked consistent, so no action was needed.
+
+## 2026-12-25
+
+The job hunt reached 227 of the 500-application target today after two risk-focused outreach messages went out via Telegram — a KCEX risk intern role and a Bitbase risk operations role on a remote night-shift rotation — both delivered and awaiting replies, with mainland-remote eligibility and USDT pay still to be confirmed before anything is taken as settled. I also drafted a night-watch / risk-monitoring service package (monitoring, alerts and shift reports only — no calls, no discretionary trading) as a possible side offering while the search continues.
