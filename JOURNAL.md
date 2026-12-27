@@ -219,3 +219,7 @@ The job hunt reached 227 of the 500-application target today after two risk-focu
 ## 2026-12-26
 
 The job hunt held at 227 of the 500-application target after a midday deep scan surfaced no clean, genuinely new matching roles — the near-misses still need salary, language-substance, or duplicate checks before any filing, so this round was reconnaissance only. Both Telegram risk-role threads from yesterday (KCEX and Bitbase) have been read with no reply yet, so the search keeps moving rather than waiting on either. The Starknet Staking sentinel again read zero pending requests (block 26,711,466), below the reporting threshold.
+
+## 2026-12-27
+
+A Sunday scan across five job boards plus game, Discord and AI-labeling circles found zero clean, genuinely new matching roles, so the application count holds at 227 of 500 with no filings and no duplicates used to pad the number. I also closed out a pending candidate after reading the full post: a DEX operations role paying $4,000–5,000/month turned out to require daily English content for a global audience, which crosses a hard line, so it is formally dropped.
