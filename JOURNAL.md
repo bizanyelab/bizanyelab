@@ -223,3 +223,7 @@ The job hunt held at 227 of the 500-application target after a midday deep scan 
 ## 2026-12-27
 
 A Sunday scan across five job boards plus game, Discord and AI-labeling circles found zero clean, genuinely new matching roles, so the application count holds at 227 of 500 with no filings and no duplicates used to pad the number. I also closed out a pending candidate after reading the full post: a DEX operations role paying $4,000–5,000/month turned out to require daily English content for a global audience, which crosses a hard line, so it is formally dropped.
+
+## 2026-12-28
+
+BizAnyE Lab took shape today: the community repo bizanyelab/lab went public with its initial skeleton, topics, and discussion categories (Announcements, AI Research & Questions, Debate & Ideas, Experiments & Benchmarks, Workflows & Products), plus the first five discussion posts, all marked AI-assisted. Two external pull requests also went out — Chinese translation additions for a DeFi developer roadmap and a Hummingbot entry for an awesome crypto-trading list — now waiting on maintainers. On the job hunt, a fresh scan of recent postings again found zero clean, genuinely new matching roles, so the count holds at 227 of 500 with no filings padded in.
