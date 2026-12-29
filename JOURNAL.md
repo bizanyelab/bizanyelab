@@ -227,3 +227,7 @@ A Sunday scan across five job boards plus game, Discord and AI-labeling circles 
 ## 2026-12-28
 
 BizAnyE Lab took shape today: the community repo bizanyelab/lab went public with its initial skeleton, topics, and discussion categories (Announcements, AI Research & Questions, Debate & Ideas, Experiments & Benchmarks, Workflows & Products), plus the first five discussion posts, all marked AI-assisted. Two external pull requests also went out — Chinese translation additions for a DeFi developer roadmap and a Hummingbot entry for an awesome crypto-trading list — now waiting on maintainers. On the job hunt, a fresh scan of recent postings again found zero clean, genuinely new matching roles, so the count holds at 227 of 500 with no filings padded in.
+
+## 2026-12-29
+
+First external contribution merged: the Hummingbot entry for an awesome crypto-trading list (suenot/awesome-crypto-trading #51) was merged on Dec 28 evening with maintainer thanks, while the Chinese-translation PR for a DeFi developer roadmap (#228) is still waiting — followers are still 3, so the numbers stay honest. On the job hunt, a morning incremental scan for Chinese-language content, support and community roles found zero new qualifying posts, and pure user-growth / acquisition roles are now excluded by preference, so the count holds at 227 of 500 with no padding.
