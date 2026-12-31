@@ -235,3 +235,7 @@ First external contribution merged: the Hummingbot entry for an awesome crypto-t
 ## 2026-12-30
 
 Opened a feature request in awslabs/cli-agent-orchestrator (#2199) for a kanban board mode that shows multi-agent session states at a glance, after the maintainer invited it in discussion #2117; it was triaged the same evening with enhancement / area-web-ui / priority-p3 labels and added to the backlog. Also replied to the first substantive external comment in the bizanyelab/lab discussion on where AI agents actually break — silent tool failures and context drift over long sessions. Followers are still 3 and stars still 0, so the work continues on substance, not numbers.
+
+## 2026-12-31
+
+The kanban feature request in awslabs/cli-agent-orchestrator (#2199) moved forward: a maintainer invited me to implement it myself and offered to take it on if I do not, so the next step is deciding whether to claim it rather than assuming the work is mine. In agent-trace (#853), the maintainer thanked me for design input and set the first-version spec from it — required commit-range parameter, split option in v1, no prompt hashing, and refusing export without a baseline — with implementation proposed by another contributor. On the job hunt, two scans today (recent postings and a deeper 30-day sweep) again found zero clean, genuinely new matching roles, so the count holds at 227 of 500 with no padding.
